@@ -16,7 +16,7 @@
       "description": "Low-fee cross-border settlement"
     }
   },
-  "logoURI": "https://github.io",
+  "logoURI": "https://therealaltruista.github.io/altruista-protocol/logo.png",
   "keywords": [
     "altruista",
     "walt",
@@ -32,13 +32,13 @@
       "name": "Wrapped ALTRUISTA",
       "symbol": "wALT",
       "decimals": 8,
-      "logoURI": "https://github.io",
+      "logoURI": "https://therealaltruista.github.io/altruista-protocol/logo.png",
       "tags": [
         "rwa",
         "settlement"
       ],
       "extensions": {
-        "website": "https://github.io",
+        "website": "https://therealaltruista.github.io/altruista-protocol/",
         "uniswapV3Pool": "0xB8d5D135c1156DE4985a8cd1d750Ad1a87dFCe69",
         "feeTiers": {
           "under10kDirect": "0.03%",
