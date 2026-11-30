@@ -1,0 +1,36 @@
+<svg xmlns="http://w3.org" width="1500" height="500" viewBox="0 0 1500 500">
+  <defs>
+    <linearGradient id="fuego" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D50000"/>
+      <stop offset="45%" stop-color="#FF6D00"/>
+      <stop offset="85%" stop-color="#FFD54F"/>
+      <stop offset="100%" stop-color="#FFF9C4"/>
+    </linearGradient>
+    <linearGradient id="cuantico" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00E676"/>
+      <stop offset="100%" stop-color="#00B0FF"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Fondo Negro Profundo -->
+  <rect width="1500" height="500" fill="#050508"/>
+
+  <!-- Marco Cuantico Exterior -->
+  <rect x="24" y="24" width="1452" height="452" rx="20" fill="none" stroke="url(#cuantico)" stroke-width="4"/>
+  <rect x="44" y="44" width="1412" height="412" rx="14" fill="none" stroke="#00E676" stroke-width="2" stroke-dasharray="20 12" opacity="0.7"/>
+
+  <!-- Emblema Izquierdo: Cuadros Cuanticos + A en Fuego Infinito -->
+  <g transform="translate(130, 75)">
+    <rect x="0" y="0" width="350" height="350" rx="24" fill="none" stroke="url(#cuantico)" stroke-width="5"/>
+    <rect x="28" y="28" width="294" height="294" rx="16" fill="none" stroke="#FFD54F" stroke-width="2" opacity="0.7"/>
+    <circle cx="175" cy="180" r="105" fill="none" stroke="url(#fuego)" stroke-width="11" opacity="0.85"/>
+    <ellipse cx="175" cy="205" rx="115" ry="40" fill="none" stroke="url(#fuego)" stroke-width="8" transform="rotate(-14 175 205)"/>
+    <path d="M175 62 L92 280 L128 280 L175 148 L222 280 L258 280 Z" fill="url(#fuego)"/>
+    <path d="M124 214 Q175 190 226 214 Q175 236 124 214 Z" fill="#FFF59D"/>
+  </g>
+
+  <!-- Tipografia Institucional Derecha -->
+  <text x="540" y="210" fill="#FFFFFF" font-family="Helvetica, Arial, sans-serif" font-size="76" font-weight="bold" letter-spacing="6">ALTRUISTA (wALT)</text>
+  <text x="544" y="275" fill="#00E676" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="bold" letter-spacing="3">INSTITUTIONAL MULTI-CHAIN SETTLEMENT ASSET</text>
+  <text x="544" y="330" fill="#FFD54F" font-family="Helvetica, Arial, sans-serif" font-size="22" letter-spacing="2">ARBITRUM ONE  •  22-ASSET &amp; GOLD RESERVE  •  40 / 30 / 30 MODEL</text>
+</svg>

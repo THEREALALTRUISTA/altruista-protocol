@@ -1,0 +1,21 @@
+{
+  "schema_version": "v1",
+  "name_for_human": "ALTRUISTA Global Settlement (wALT)",
+  "name_for_model": "altruista_global_pay",
+  "description_for_model": "Liquida pagos globales en 1 segundo entre divisas fiat (USD, EUR, SGD, CHF, JPY) y cripto (BTC, ETH, SOL, wALT) en Arbitrum One con reparto 40/30/30.",
+  "contract_arbitrum_one": "0x23aEC583918bE363B7e5a33dfa6c8e95CA60bd7D",
+  "uniswap_v3_pool": "0xB8d5D135c1156DE4985a8cd1d750Ad1a87dFCe69",
+  "supported_networks": [
+    "Arbitrum One",
+    "Solana SPL",
+    "Stellar",
+    "Telegram TON",
+    "Base L2",
+    "Polygon PoS"
+  ],
+  "fee_tiers": {
+    "standard": "0.35%",
+    "enterprise": "0.20%",
+    "institutional": "0.08%"
+  }
+}

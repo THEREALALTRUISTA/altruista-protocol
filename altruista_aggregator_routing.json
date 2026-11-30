@@ -1,0 +1,47 @@
+{
+  "protocol": "ALTRUISTA Global Payment & Liquidity Router",
+  "chainId": 42161,
+  "network": "Arbitrum One",
+  "token": {
+    "symbol": "wALT",
+    "address": "0x23aEC583918bE363B7e5a33dfa6c8e95CA60bd7D",
+    "decimals": 8,
+    "verified": true
+  },
+  "targetAggregators": [
+    "1inch",
+    "ParaSwap",
+    "KyberSwap",
+    "0x",
+    "LI.FI",
+    "NOWPayments"
+  ],
+  "competitiveFeeTiers": {
+    "retailUnder10kDirect": "0.03% (Transfers & Payments < $10,000 USD)",
+    "retailUnder10kSwap": "0.04% (Cross-Asset Swaps < $10,000 USD)",
+    "uniswapV3OnChainMapping": "0.05% (500 bps) / 0.30% (3000 bps active pool)"
+  },
+  "bridgePairs": [
+    {
+      "pair": "wALT/wBTC",
+      "quoteToken": "0x2f2a2543B76A4166549F7aaB2e75Bef0aefC5B0f",
+      "targetFeeBps": 500
+    },
+    {
+      "pair": "wALT/USDC",
+      "quoteToken": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+      "targetFeeBps": 500
+    },
+    {
+      "pair": "wALT/USDT",
+      "quoteToken": "0xFd086bC7CD5C481DCC9C85ebE478A1C0b69FCbb9",
+      "targetFeeBps": 500
+    },
+    {
+      "pair": "wALT/WETH",
+      "quoteToken": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+      "activePool": "0xB8d5D135c1156DE4985a8cd1d750Ad1a87dFCe69"
+    }
+  ],
+  "updatedAt": "2026-11-30T18:29:17.507499+00:00"
+}

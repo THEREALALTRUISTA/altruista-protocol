@@ -1,0 +1,52 @@
+{
+  "name": "ALTRUISTA Global Settlement Token List",
+  "timestamp": "2026-11-30T18:29:17Z",
+  "version": {
+    "major": 1,
+    "minor": 1,
+    "patch": 0
+  },
+  "tags": {
+    "rwa": {
+      "name": "Real World Asset Backed",
+      "description": "Backed by Gold & 22-Asset Reserve"
+    },
+    "settlement": {
+      "name": "Global Payment Rail",
+      "description": "Low-fee cross-border settlement"
+    }
+  },
+  "logoURI": "https://lhr.life",
+  "keywords": [
+    "altruista",
+    "walt",
+    "arbitrum",
+    "payments",
+    "rwa",
+    "settlement"
+  ],
+  "tokens": [
+    {
+      "chainId": 42161,
+      "address": "0x23aEC583918bE363B7e5a33dfa6c8e95CA60bd7D",
+      "name": "Wrapped ALTRUISTA",
+      "symbol": "wALT",
+      "decimals": 8,
+      "logoURI": "https://lhr.life",
+      "tags": [
+        "rwa",
+        "settlement"
+      ],
+      "extensions": {
+        "uniswapV3Pool": "0xB8d5D135c1156DE4985a8cd1d750Ad1a87dFCe69",
+        "feeTiers": {
+          "under10kDirect": "0.03%",
+          "under10kSwap": "0.04%",
+          "institutional": "0.08%",
+          "standardPool": "0.30%"
+        },
+        "allocationModel": "40% Treasury / 30% Auditable Philanthropy / 30% Gold Reserve"
+      }
+    }
+  ]
+}
