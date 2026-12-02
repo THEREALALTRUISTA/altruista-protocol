@@ -36,3 +36,7 @@ Every transaction and fee generated across the ALTRUISTA network follows a verif
 - **Standard Uniswap Token List JSON:** [`./altruista.tokenlist.json`](./altruista.tokenlist.json)
 - **DEX Aggregator Routing Manifest:** [`./altruista_aggregator_routing.json`](./altruista_aggregator_routing.json)
 - **External Security & Reserve Audit Dossier:** [`./DOSSIER_AUDITORIA_EXTERNA.md`](./DOSSIER_AUDITORIA_EXTERNA.md)
+- ## 🌐 Official Live Portal & Instant Payment Gateway
+
+- **Official 24/7 Global Portal:** https://github.io
+- **Live Direct Payment Checkout (NOWPayments):** https://nowpayments.io
